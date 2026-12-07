@@ -1,0 +1,8 @@
+The evaluation toolkit in this directory (deepseek_score.py, fill_asr_hyp.py,
+eval_ds.sh) is released under the MIT license (see the repository root
+LICENSE).
+
+test_meeting_ref.jsonl shipped here is a 5-utterance minimal sample with
+entirely fictional content for a quick trial run. It is NOT the evaluation
+reference. The full reference must be built from the open-source
+"test_meeting" corpus according to its own license terms.
